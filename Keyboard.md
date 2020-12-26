@@ -18,6 +18,6 @@ The ZX Spectrum's keyboard is a very special beast! It is not uncommon that one 
 | <kbd>Restore</kbd>      | Break           | Break command, for example for interrupting BASIC programs. Equivalent to <kbd>CAPS SHIFT</kbd> + <kbd>Space</kbd>
 | <kbd>Run/Stop</kbd>     | Graphics        | Switch to `G` mode and back. Equivalent to <kbd>CAPS SHIFT</kbd> + <kbd>9</kbd>
 
-In general, the characters and functions shown on a MEGA65 key are mapped as closely as possible to the Spectrum. This is also true for the cursor keys and for the colors, which you can reach via <kbd>Alt</kbd> + \<number key\>.
+In general, the characters and functions shown on a MEGA65 key are mapped as closely as possible to the Spectrum. This is also true for the cursor keys and for the colors, which you can reach via <kbd>Alt</kbd> + \<number key\> (background) and <kbd>Alt</kbd> + <Shift> + \<number key\> (foreground).
 
 Have a look at the [ZX Basic Manual](https://worldofspectrum.org/ZXBasicManual/zxmanchap1.html) to learn more about the five edit modes `K`, `L`, `C`, `E` and `G`.
