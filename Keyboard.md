@@ -17,6 +17,7 @@ The ZX Spectrum's keyboard is a very special beast! It is not uncommon that one 
 | <kbd>Inst/Del</kbd>     | Inv. Video      | BASIC's inverted colors, equivalent to <kbd>CAPS SHIFT</kbd> + <kbd>4</kbd>.
 | <kbd>Restore</kbd>      | Break           | Break command, for example for interrupting BASIC programs. Equivalent to <kbd>CAPS SHIFT</kbd> + <kbd>Space</kbd>
 | <kbd>Run/Stop</kbd>     | Graphics        | Switch to `G` mode and back. Equivalent to <kbd>CAPS SHIFT</kbd> + <kbd>9</kbd>
+| <kbd>Esc</kbd>          | (NMI)           | Trigger an NMI. In ESXDOS this enters the NMI Browser.
 
 In general, the characters and functions shown on a MEGA65 key are mapped as closely as possible to the Spectrum. This is also true for the cursor keys and for the colors, which you can reach via <kbd>Alt</kbd> + \<number key\> (background) and <kbd>Alt</kbd> + <kbd>Shift</kbd> + \<number key\> (foreground).
 
