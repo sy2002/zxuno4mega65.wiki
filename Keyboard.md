@@ -2,7 +2,7 @@
 
 The ZX Spectrum's keyboard is a very special beast! It is not uncommon that one key is having five different meanings. When you are in **Spectrum 16k/48k** or **Spectrum+** mode, you might want to have this schematic illustration at hand.
 
-## MEGA65 key mapping
+## MEGA65 Key Mapping
 
 | MEGA65                  | ZX Spectrum     | Comment
 |-------------------------|-----------------|------------------------------------------------------------------
@@ -18,7 +18,20 @@ The ZX Spectrum's keyboard is a very special beast! It is not uncommon that one 
 | <kbd>Restore</kbd>      | Break           | Break command, for example for interrupting BASIC programs. Equivalent to <kbd>CAPS SHIFT</kbd> + <kbd>Space</kbd>
 | <kbd>Run/Stop</kbd>     | Graphics        | Switch to `G` mode and back. Equivalent to <kbd>CAPS SHIFT</kbd> + <kbd>9</kbd>
 | <kbd>Esc</kbd>          | (NMI)           | Trigger an NMI. In ESXDOS this enters the NMI Browser.
+| <kbd>Caps Lock</kbd>    | (Alt. mapping)  | Alternate keyboard mapping: See "Standard and Joystick Mode" for the cursor keys
 
-In general, the characters and functions shown on a MEGA65 key are mapped as closely as possible to the Spectrum. This is also true for the cursor keys and for the colors, which you can reach via <kbd>Alt</kbd> + \<number key\> (background) and <kbd>Alt</kbd> + <kbd>Shift</kbd> + \<number key\> (foreground).
+### Cursor Keys: Standard and Joystick Mode
+
+* The MEGA65's cursor keys behave like expected: They behave like the Spectrum's cursor keys. They are mapped to the cursor key sequences of the Spectrum as shown in the image above: Spectrum's <kbd>CAPS SHIFT</kbd> + \<5 to 8\>. 
+
+* When the MEGA <kbd>Caps Lock</kbd> mode is active, then the cursor keys are emulating a Sinclair joystick ("right" map) by mapping the joystick movements to the following numbers: 6=left, 7=right, 8=down, 9=up, 0=fire. The <kbd>Space</kbd> key is mapped to fire in this mode.
+
+### Convenience Functions
+
+In general, the characters and functions shown on a MEGA65 key are mapped as closely as possible to the Spectrum. For example if you press <kbd>Shift</kbd> + <kbd>:</kbd>, then you will receive a <kbd>[</kbd> just like you would expect it, when you look at the MEGA65 keyboard. In the background, the MEGA65 keyboard is sending the sequence to enter `E` mode and then <kbd>SYMBOL SHIFT</kbd> + <kbd>Y</kbd>.
+
+This convenience functions work everywhere possible, see also the information about the <kbd>Alt</kbd> key above.
+
+It works also for the Spectrum's color modes in BASIC, which you can reach on the MEGA65 keyboard via <kbd>Alt</kbd> + \<number key\> (background) and <kbd>Alt</kbd> + <kbd>Shift</kbd> + \<number key\> (foreground).
 
 Have a look at the [ZX Basic Manual](https://worldofspectrum.org/ZXBasicManual/zxmanchap1.html) to learn more about the five edit modes `K`, `L`, `C`, `E` and `G`.
