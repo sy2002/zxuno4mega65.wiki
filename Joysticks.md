@@ -18,7 +18,10 @@ There were several competing [Joystick Standards](http://www.retroisle.com/gener
 * Cursor
 * Fuller
 
+#### Joystick TODOs
 
-Both joysticks by default behave like 
-
-http://www.retroisle.com/general/spectrum_joysticks.php
+* Currently, you need to directly write to ZX UNO registers to configure the joysticks.
+  We might want to make this configurable: Which joystick is emulated when CAPS LOCK is on?
+  (Also explain this in the keyboard mapping Wiki.)
+  Which joystick is being emulated when a hardware joystick in port #1 is used? 
+* Describe the debouncing (5ms for the axis, 1ms for the button); add a Register for making it configurable?
