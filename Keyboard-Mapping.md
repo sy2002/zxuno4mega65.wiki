@@ -1,4 +1,4 @@
-![ZX Spectrum 48k Rubber Keyboard](/assets/keyboard-48k-rubber-2x.png)
+[[/assets/keyboard-48k-rubber-2x.png|ZX Spectrum 48k Rubber Keyboard]]
 
 The ZX Spectrum's keyboard is a very special beast! It is not uncommon that one key is having five different meanings. When you are in **Spectrum 16k/48k** or **Spectrum+** mode, you might want to have this schematic illustration at hand.
 
