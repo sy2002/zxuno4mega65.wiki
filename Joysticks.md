@@ -1,2 +1,24 @@
-* ZX-Uno @ MEGA65 currently supports one physical joystick (port #1) and one emulated joystick via the keyboard's cursor keys while CAPS LOCK is on.
-* By default, both - the physical joystick in port #1 and the emulated joystick via the keyboard - are acting as 
+Besides **real joysticks**, that you can plug in MEGA65's joystick ports, ZX-Uno @ MEGA65 also supports an **emulated joystick**: Switch on <kbd>CAPS LOCK</kbd> on your MEGA65 keyboard. Now you can use the cursor keys <kbd>&#8592;</kbd> <kbd>&#8594;</kbd> <kbd>&#8593;</kbd> <kbd>&#8595;</kbd> as joystick and the <kbd>Space</kbd> bar as fire button.
+
+When you power on the machine, all three joystick ports, i.e. the two real joystick ports #1 and #2 as well as the emulated joystick port are all configured to act as "Sinclair P2 ("right" joystick port)". If you are playing alone (only one joystick needed), then you just need to configure your game to use "Sinclair" - or sometimes it is also called "Interface 2" - as Joystick and everything will just work.
+
+
+
+currently supports two types of joysticks: **Real joysticks**
+
+* **Real joystick**: If you want to play with only one joystick, then it does not matter, if you plug it into port #1 or port #2. If you want to
+
+* **Emulated joystick**: 
+
+There were several competing [Joystick Standards](http://www.retroisle.com/general/spectrum_joysticks.php) for the ZX Spectrum. We are supporting:
+
+* Kempston
+* Sinclair P1 ("left" joystick port)
+* Sinclair P2 ("right" joystick port)
+* Cursor
+* Fuller
+
+
+Both joysticks by default behave like 
+
+http://www.retroisle.com/general/spectrum_joysticks.php
