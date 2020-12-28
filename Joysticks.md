@@ -1,0 +1,2 @@
+* ZX-Uno @ MEGA65 currently supports one physical joystick (port #1) and one emulated joystick via the keyboard's cursor keys while CAPS LOCK is on.
+* By default, both - the physical joystick in port #1 and the emulated joystick via the keyboard - are acting as 
