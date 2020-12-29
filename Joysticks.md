@@ -10,7 +10,7 @@
 
 ## Details
 
-When you power on the machine, all three joystick ports, i.e. the two real joystick ports #1 and #2 as well as the emulated joystick port are configured to act as *Sinclair P1 ("right" joystick port)*. If you are playing alone (only one joystick needed), then you just need to configure your game to use *Sinclair* - or sometimes it is also called *Interface 2* - as Joystick and everything will just work because most games are supporting *Sinclair* and are configured to use the "right" joystick port for player 1.
+When you power on the machine, all three joystick ports, i.e. the two real joystick ports #1 and #2 as well as the emulated joystick port are configured to act as *Sinclair P1 ("right" joystick port)*. If you are playing alone (only one joystick needed), then you just need to configure your game's joystick setting to use *Sinclair* - or sometimes it is also called *Interface 2* - and everything will "just work" because most games are supporting *Sinclair* and are configured to use the "right" joystick port for player 1.
 
 There were several competing [Joystick Standards](http://www.retroisle.com/general/spectrum_joysticks.php) for the ZX Spectrum. We are supporting:
 
@@ -63,7 +63,7 @@ If you want to use two joysticks at once, then you need to change the joystick c
 Choose from this table: Which configuration do you want for joystick port #1? This is `A`. Which one or joystick port #2 and for the emulated joystick? This is `B`. The sum of `A` and `B` equals `X`, which you need to use in the above-mentined `OUT` command.
 
 | Joystick Model        | A: Port #1 | B: Port #2 & Emulation
-|-----------------------|------------|----------------------------
+|:----------------------|:-----------|-----------------------
 | switched-off          | 0          | 0
 | Kempston              | 16         | 1
 | Sinclair P1           | 32         | 2
