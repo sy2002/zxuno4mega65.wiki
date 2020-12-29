@@ -31,6 +31,8 @@ There were several competing [Joystick Standards](http://www.retroisle.com/gener
    ```
 4. You should see the joystick movements and the pressed fire button on the top right of the screen
 
+[[/assets/testkeys.png|ZX Spectrum 48k Rubber Keyboard]]
+
 ### Changing the joystick configuration
 
 
