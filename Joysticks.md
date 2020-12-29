@@ -22,7 +22,14 @@ There were several competing [Joystick Standards](http://www.retroisle.com/gener
 
 ### Testing your joystick
 
-If you
+1. Insert the SD Card that you prepared in the [[Getting Started]] guide
+2. Reset the machine
+3. Enter the following two comands (the `LOAD` command is entered by pressing <kbd>J</kbd>):
+   ```
+   .tapein /zx/tests/testkeys.tap
+   LOAD ""
+   ```
+4. You should see the joystick movements and the pressed fire button on the top right of the screen
 
 ### Changing the joystick configuration
 
