@@ -2,4 +2,6 @@
 
 ## Go to the [[Keyboard Mapping]] page
 
+## Go to the [[Joysticks]] page
+
 
