@@ -1,4 +1,4 @@
-### Quickstart
+## Quickstart
 
 1. Plug in a real joystick to MEGA65's joystick port #1 or #2. As long as you are playing with only one joystick, it does not matter which port you choose.
 
@@ -8,7 +8,7 @@
 
 4. Play
 
-### Details
+## Details
 
 When you power on the machine, all three joystick ports, i.e. the two real joystick ports #1 and #2 as well as the emulated joystick port are configured to act as *Sinclair P2 ("right" joystick port)*. If you are playing alone (only one joystick needed), then you just need to configure your game to use *Sinclair* - or sometimes it is also called *Interface 2* - as Joystick and everything will just work because most games are supporting *Sinclair* and are configured to use the "right" joystick port for player 1.
 
@@ -17,10 +17,10 @@ There were several competing [Joystick Standards](http://www.retroisle.com/gener
 * Kempston
 * Sinclair P1 ("left" joystick port)
 * Sinclair P2 ("right" joystick port)
-* Cursor
+* Cursor (aka AGF aka Protek)
 * Fuller
 
-### Testing your joystick
+## Testing your joystick
 
 1. Insert the SD Card that you prepared in the [[Getting Started]] guide
 2. Reset the machine
@@ -29,17 +29,21 @@ There were several competing [Joystick Standards](http://www.retroisle.com/gener
    .tapein /zx/tests/testkeys.tap
    LOAD ""
    ```
-4. You should see the joystick movements and the pressed fire button on the top right of the screen
+4. You should see the joystick movements and the pressed fire button on the top right of the screen:
 
 [[/assets/testkeys.png|ZX Spectrum 48k Rubber Keyboard]]
 
-### Changing the joystick configuration
+## Changing the joystick configuration
+
+If you want to use two joysticks at once, then you need to change the joystick configuration. The configuration is remembered after a reset (e.g. by using the MEGA65 reset button). But the configuration needs to be redone after a power cycle. Here is how you do it:
+
+1. Calculate the number `X` by adding the number `A` and the number `B` (see table below).
+2. Reset your MEGA65
+3. Type in the following two commands. You produce `OUT` by pressing and releasing <kbd>Ctrl</kbd> (you should see the cursor changing into `E`) and then <kbd>Shift</kbd> + <kbd>O</kbd>. Do not enter `X` literally, but enter the number you calculated, instead.
+   ```
+   OUT 64571, 6
+   OUT 64827, X
+   ```
 
 
 
-#### Joystick TODOs
-
-* Currently, you need to directly write to ZX UNO registers to configure the joysticks.
-  We might want to make this configurable: Which joystick is emulated when CAPS LOCK is on?
-  (Also explain this in the keyboard mapping Wiki.)
-  Which joystick is being emulated when a hardware joystick in port #1 is used? 
