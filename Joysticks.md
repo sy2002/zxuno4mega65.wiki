@@ -10,17 +10,19 @@
 
 ## Details
 
-When you power on the machine, all three joystick ports, i.e. the two real joystick ports #1 and #2 as well as the emulated joystick port are configured to act as *Sinclair P2 ("right" joystick port)*. If you are playing alone (only one joystick needed), then you just need to configure your game to use *Sinclair* - or sometimes it is also called *Interface 2* - as Joystick and everything will just work because most games are supporting *Sinclair* and are configured to use the "right" joystick port for player 1.
+When you power on the machine, all three joystick ports, i.e. the two real joystick ports #1 and #2 as well as the emulated joystick port are configured to act as *Sinclair P1 ("right" joystick port)*. If you are playing alone (only one joystick needed), then you just need to configure your game to use *Sinclair* - or sometimes it is also called *Interface 2* - as Joystick and everything will just work because most games are supporting *Sinclair* and are configured to use the "right" joystick port for player 1.
 
 There were several competing [Joystick Standards](http://www.retroisle.com/general/spectrum_joysticks.php) for the ZX Spectrum. We are supporting:
 
 * Kempston
-* Sinclair P1 ("left" joystick port)
-* Sinclair P2 ("right" joystick port)
+* Sinclair P1 ("right" joystick port): Default after power-on
+* Sinclair P2 ("left" joystick port)
 * Cursor (aka AGF aka Protek)
 * Fuller
 
 ## Testing your joystick
+
+### Configured as Sinclair P1 (default mode)
 
 1. Insert the SD Card that you prepared in the [[Getting Started]] guide
 2. Reset the machine
@@ -32,6 +34,19 @@ There were several competing [Joystick Standards](http://www.retroisle.com/gener
 4. You should see the joystick movements and the pressed fire button on the top right of the screen:
 
 [[/assets/testkeys.png|ZX Spectrum 48k Rubber Keyboard]]
+
+### Configured as Kempston
+
+Enter the following BASIC program and run it. You will see the direction of the pushed joystick and the fire button represented as numbers. You might want to open the [[Keyboard Mapping]] in parallel while you type:
+
+```
+10 LET kj = IN 31
+20 PRINT AT 5, 5, kj, "  "
+30 GO TO 10
+RUN
+```
+
+Press <kbd>Restore</kbd> to end the program.
 
 ## Changing the joystick configuration
 
@@ -45,5 +60,15 @@ If you want to use two joysticks at once, then you need to change the joystick c
    OUT 64827, X
    ```
 
+Choose from this table: Which configuration do you want for joystick port #1? This is `A`. Which one or joystick port #2 and for the emulated joystick? This is `B`. The sum of `A` and `B` equals `X`, which you need to use in the above-mentined `OUT` command.
 
+| Joystick Model        | A: Port #1 | B: Port #2 & Emulation
+|-----------------------|------------|----------------------------
+| switched-off          | 0          | 0
+| Kempston              | 16         | 1
+| Sinclair P1           | 32         | 2
+| Sinclair P2           | 48         | 3
+| Cursor / AGF / Protek | 64         | 4
+| Fuller                | 80         | 5
 
+Example: If you want the joystik in port #1 to act as Kempston and the joystick in port #2 (including the emulated "cursor-key-joystick") to act as Sinclair P1, then `X = A + B = 16 + 2 = 18`.
