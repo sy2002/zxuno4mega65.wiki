@@ -1,0 +1,36 @@
+### Quickstart
+
+1. Plug in a real joystick to MEGA65's joystick port #1 or #2. As long as you are playing with only one joystick, it does not matter which port you choose.
+
+2. Alternatively, switch on <kbd>CAPS LOCK</kbd> on your MEGA65 to turn the cursor keys <kbd>&#8592;</kbd> <kbd>&#8594;</kbd> <kbd>&#8593;</kbd> <kbd>&#8595;</kbd> into an emulated joystick. Use the <kbd>Space</kbd> bar as a fire button.
+
+3. In the game that you want to play, select the **Sinclair** joystick option, which is sometimes also called **Interface 2**.
+
+4. Play
+
+### Details
+
+When you power on the machine, all three joystick ports, i.e. the two real joystick ports #1 and #2 as well as the emulated joystick port are configured to act as *Sinclair P2 ("right" joystick port)*. If you are playing alone (only one joystick needed), then you just need to configure your game to use *Sinclair* - or sometimes it is also called *Interface 2* - as Joystick and everything will just work because most games are supporting *Sinclair* and are configured to use the "right" joystick port for player 1.
+
+There were several competing [Joystick Standards](http://www.retroisle.com/general/spectrum_joysticks.php) for the ZX Spectrum. We are supporting:
+
+* Kempston
+* Sinclair P1 ("left" joystick port)
+* Sinclair P2 ("right" joystick port)
+* Cursor
+* Fuller
+
+### Testing your joystick
+
+If you
+
+### Changing the joystick configuration
+
+
+
+#### Joystick TODOs
+
+* Currently, you need to directly write to ZX UNO registers to configure the joysticks.
+  We might want to make this configurable: Which joystick is emulated when CAPS LOCK is on?
+  (Also explain this in the keyboard mapping Wiki.)
+  Which joystick is being emulated when a hardware joystick in port #1 is used? 
