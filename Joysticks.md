@@ -60,7 +60,7 @@ If you want to use two joysticks at once, then you need to change the joystick c
    OUT 64827, X
    ```
 
-Choose from this table: Which configuration do you want for joystick port #1? This is `A`. Which one or joystick port #2 and for the emulated joystick? This is `B`. The sum of `A` and `B` equals `X`, which you need to use in the above-mentined `OUT` command.
+Choose from this table: Which configuration do you want for joystick port #1? This is `A`. Which one for joystick port #2 and for the emulated joystick? This is `B`. The sum of `A` and `B` equals `X`, which you need to use in the above-mentined `OUT` command.
 
 | Joystick Model        | A: Port #1 | B: Port #2 & Emulation
 |:----------------------|:-----------|-----------------------
