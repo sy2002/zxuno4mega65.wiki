@@ -1,6 +1,6 @@
 1. Choose the right core and install the ZX-Uno @ MEGA65 Core on your MEGA65
 
-2. [Prepare](#how-to-prepare-an-sd-card) an SD card for the ZX-Uno @ MEGA65
+2. [Prepare](#repare-an-sd-card) an SD card for the ZX-Uno @ MEGA65
 
 3. Insert the SD card into the slot for MEGA65's **internal** card (the one in the tray): This is currently
    the only SD card slot, that we currently support.
@@ -11,7 +11,7 @@
 
 6. Learn more about how to use [[Joysticks]]
 
-## How to prepare an SD Card
+## 2. Prepare an SD Card
 
 You can use your existing MEGA65 SD card and just add some files; you do not need to use a new card.
 If you decide to use a new card, then make sure that it is a SDHC card between 4 GB and 32 GB formatted as FAT32.
