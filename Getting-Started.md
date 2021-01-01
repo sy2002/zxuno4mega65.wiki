@@ -30,12 +30,18 @@ Additionally we will deliberately download some 48k games that need a manual swi
 4. Download the keyboard and joystick test program [testkeys.tap](https://github.com/sy2002/zxuno4mega65/raw/master/test/keyb_test/testkeys.tap)
    and copy it into the `tests` folder.
 
-5. Copy the following downloads into the `games` folder. You might wanto to rename them to the 8.3 naming scheme for
+5. Copy the following downloads into the `games` folder. You might want to rename them to the 8.3 naming scheme for
    a more convenient file name display in ESXDOS:
   
    a) [Rick Dangerous](http://abrimaal.pro-e.pl/zx/rick-dangerous.tap.zip), ULAPplus version, runs directly from NMI menu<br>
    b) [Commando](http://abrimaal.pro-e.pl/zx/commando.zip), ULAplus version, needs a manual switch to 48k mode<br>
    c) [Boulder Dash](https://www.worldofspectrum.org//pub/sinclair/games/b/BoulderDash.tap.zip), standard version, runs directly from NMI menu
+
+6. Copy the following downloads into the `demos` folder. 
+
+   a) [aeon by Triebkraft & 4th Dimension](ftp://ftp.untergrund.net/users/diver4d/tbk4d-08-aeonfinal.zip)<br>
+   b) [mescaline synesthesia by deMarche](ftp://ftp.untergrund.net/users/diver4d/tum09/low-end%20demo/zx_demo_mescaline_synesthesia_with_emu.zip)<br>
+   c) [recycler by Thesuper](https://files.scene.org/view/parties/2012/chaosconstructions12/zx_demo/recycler_by_thesuper.zip)
 
 x. In general, when you copy software to your SD card: Make sure that you use the `.tap` format. Other formats, such as `.
    
