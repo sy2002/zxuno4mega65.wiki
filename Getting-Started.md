@@ -48,7 +48,6 @@ Additionally we will deliberately download some 48k games that need a manual swi
 
    a) [aeon by Triebkraft & 4th Dimension](ftp://ftp.untergrund.net/users/diver4d/tbk4d-08-aeonfinal.zip)<br>
    b) [mescaline synesthesia by deMarche](ftp://ftp.untergrund.net/users/diver4d/tum09/low-end%20demo/zx_demo_mescaline_synesthesia_with_emu.zip)<br>
-   c) [recycler by Thesuper](https://files.scene.org/get/parties/2012/chaosconstructions12/zx_demo/recycler_by_thesuper.zip)
 
 7. In general, when you copy software to your SD card: Make sure that you use the `.tap` format. Other formats will most probably not work.
    
