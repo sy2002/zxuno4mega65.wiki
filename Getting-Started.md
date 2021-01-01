@@ -1,14 +1,21 @@
-1. [Prepare](#1-prepare-an-sd-card) an SD card<br><br>
-   Insert the SD card into the **internal** SD card slot of the MEGA65 (the one in the bottom tray):
-   This is currently the only SD card slot, that we support.
+Make sure you use the right hardware:
 
+* This core supports the MEGA65 **R2** and **R3**.
+* It uses **VGA** for video output and the **3.5mm audio jack** for audio output. No HDMI.
+* Insert the SD card that you will prepare below into the **internal** SD card slot of the MEGA65 (the one in the bottom tray):
+  This is currently the only SD card slot, that this core supports.
+
+Follow these steps to get started:
+
+1. [Prepare](#1-prepare-an-sd-card) an SD card
+   
 2. [Choose](#2-choose-the-right-core-and-install-it) the right core and [install](#1-choose-the-right-core-and-install-it) the ZX-Uno @ MEGA65 Core on your machine.
 
-4. Run a bunch of tests to check if everything works
+3. [Run a bunch of tests](#3-run-a-bunch-of-tests-to-check-if-everything-works) to check if everything works
 
-5. Learn more about the [[Keyboard Mapping]]
+4. Learn more about the [[Keyboard Mapping]]
 
-6. Learn more about how to use [[Joysticks]]
+5. Learn more about how to use [[Joysticks]]
 
 ## 1. Prepare an SD Card
 
@@ -59,3 +66,38 @@ an FPGA JTag connection.
 | [[/assets/mega65-r2.jpg]]   | MEGA65&nbsp;R2  | [zxuno08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/zxuno08.cor)| [zxuno08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/zxuno08.bit)
 | [[/assets/mega65-r3.jpg]]   | MEGA65&nbsp;R3  | Core                        | Bit
 
+## 3. Run a bunch of tests to check if everything works
+
+Boot up the core, either using the <kbd>No Scroll</kbd> mechanism or by using the `M65` command line tool. You should see a light gray screen with the following copyright message displayed in black: (c) 1982 Sinclair Research Ltd
+
+### 48k Basic
+
+Start typing while you see the copyright screen:
+
+<kbd>1</kbd> <kbd>0</kbd> <kbd>Space</kbd> <kbd>p</kbd> <kbd>Shift</kbd>+<kbd>2</kbd> Hello MEGA65!!! <kbd>Shift</kbd>+<kbd>2</kbd> <kbd>Return</kbd><br>
+<kbd>2</kbd> <kbd>0</kbd> <kbd>Space</kbd> <kbd>g</kbd> 10 <kbd>Return</kbd>
+
+For your convenience, we are showing the keystrokes here because of the non-trivial Spectrum [[Keyboard Mapping]]. When you are done, you should see something like this:
+
+```
+10 PRINT "Hello MEGA65!!!"
+20 GO TO 10
+```
+Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some nice MEGA65 greetings. End the program with <kbd>Restore</kbd> and then press <kbd>Enter</kbd>.
+
+### Keyboard and joystick
+
+1. Press <kbd>Esc</kbd> while being in 48k BASIC or while you see the initial copyright screen.
+
+2. The ESCDOS NMI Menu opens. This is a convenient file browser and program starter. You can press <kbd>h</kbd> to see
+   a nice help screen, but then you need to reset your MEGA65 afterwards, so we propose not to press <kbd>h</kbd> right now.
+
+3. Navigate to `zx`, press <kbd>Enter</kbd> and then to `tests` (press <kbd>Enter</kbd>) and then to `testkeys.tap` and
+   press <kbd>Enter</kbd> to start the keyboard and joystick test program.
+
+4. Play around with the keyboard.
+
+5. If you have a joystick: Plug it in now into port #1 or #2 and move it. You should see a graphical representation
+   of your joystick's movements at the top-right corner of the screen.
+
+6. Activate <kbd>Caps Lock</kbd>
