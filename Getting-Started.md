@@ -106,7 +106,7 @@ Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some ni
 
 7. Deactivate <kbd>Caps Lock</kbd>.
 
-### Playing an ULAplus game with joystick
+### Rick Dangerous: Playing an ULAplus game with joystick
 
 1. Press <kbd>Esc</kbd>
 
@@ -129,3 +129,48 @@ Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some ni
 7. Press fire on your joystick (or <kbd>Space</kbd> on your keyboard) to start the game.
 
 8. Play with your joystick or using the cursor keys while <kbd>Caps Lock</kbd> is on.
+
+### Commando: Playing a 48k game that needs manual intervention
+
+1. Press <kbd>Esc</kbd>
+
+2. If you followed this tutorial in sequence, then you should be still in the `/ZX/GAMES` folder.
+
+3. Start Commando
+
+4. Press <kbd>Space</kbd> after you have seen the welcome screen. And then answer the first question
+   "Enhanced Colours" with <kbd>y</kbd>+<kbd>Enter</kbd> and then answer all the other questions with
+   <kbd>n</kbd>+<kbd>Enter</kbd>. When you see "OK", then press <kbd>Enter</kbd> again.
+
+5. See how the game crashes.
+
+Commando is a perfect example of a 48k game, that needs manual intervention. Follow this sequence to play it:
+
+1. Boot to the 48k BASIC, e.g. by cold starting the ZX Spectrum core and then pressing <kbd>Enter</kbd>.
+
+2. You should see a blinking cursor and the letter `K`. (If you want to know what this `K` means,
+   then visit [this link](https://worldofspectrum.org/ZXBasicManual/zxmanchap1.html).)
+
+3. Press the <kbd>Ctrl</kbd> key once, but leave it alone afterwards (do not keep it pressed).
+
+4. The `K` should have turned into an `E` by now. The cursor is still blinking.
+
+5. Press <kbd>Shift</kbd>+<kbd>o</kbd>. You should see `OUT` and a blinking cursor and the letter `L`.
+
+6. Enter `32765, 48` and press <kbd>Return</kbd>
+
+7. You should see something like: `0 OK, 0:1`
+
+8. Press the <kbd>.</kbd> (dot) key and enter directly after the dot (without a space) `tapein /zx/games/commando.tap`
+
+9. Press <kbd>j</kbd> and you will see "LOAD". Enter `""` by pressing <kbd>Shift</kbd>+<kbd>2</kbd> twice. Then press <kbd>Enter</kbd>.
+
+10. Press <kbd>Space</kbd> after you see the load screen and answer the questions just like described above.
+
+11. The game will start.
+
+12. Press <kbd>j</kbd> to choose the joystick and then press <kbd>2</kbd> for "Interface II", which is just another name for
+    the Spectrum joystick. It has nothing to do in which hardware port you plugged in your joystick, which does not matter.
+    Turn on <kbd>Caps Lock</kbd>, if you want to use the joystick emulation via cursor keys.
+
+13. Press <kbd>s</kbd> to start the game.
