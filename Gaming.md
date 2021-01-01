@@ -62,6 +62,6 @@ ULAplus is an enhanced ULA for the ZX Spectrum. It can be implemented as a plug-
 
 * 300 legal ULAplus games: https://sourcesolutions.itch.io/ulaplus10
 
-* Some really great ULAplus games such as Rick Dangerous and R-Type with unclear copyright status: http://abrimaal.pro-e.pl/zx/ulaplus.htm
+* Some really great ULAplus games such as Action Force, Arkanoid, Bomb Jack, Rick Dangerous and R-Type with unclear copyright status: http://abrimaal.pro-e.pl/zx/ulaplus.htm
 
 * The source for "everything" with partially unclear copyright status: https://worldofspectrum.org/
