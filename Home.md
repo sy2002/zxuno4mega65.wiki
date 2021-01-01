@@ -1,4 +1,5 @@
-# Welcome to the zxuno4mega65 wiki!
+# ZX-Uno @ MEGA65: ZX Spectrum Core
+[[/assets/ZXSpectrum48k.jpg]]
 
 ## Go to the [[Keyboard Mapping]] page
 
