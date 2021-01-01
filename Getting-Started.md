@@ -1,15 +1,22 @@
-1. Choose the right core and install the ZX-Uno @ MEGA65 Core on your MEGA65
+1. [Choose](#1-choose-the-right-core-and-install-it) the right core and [install](#1-choose-the-right-core-and-install-it) the ZX-Uno @ MEGA65 Core on your machine. Power-off your device afterwards.
 
-2. [Prepare](#repare-an-sd-card) an SD card for the ZX-Uno @ MEGA65
+2. [Prepare](#2-prepare-an-sd-card) an SD card
 
 3. Insert the SD card into the slot for MEGA65's **internal** card (the one in the tray): This is currently
-   the only SD card slot, that we currently support.
+   the only SD card slot, that we currently support. Power-on your device and use <kbd>No Scroll</kbd> to boot the ZX-Uno @ MEGA65 Core.
 
 4. Run a small test to check if the basics are working
 
 5. Learn more about the [[Keyboard Mapping]]
 
 6. Learn more about how to use [[Joysticks]]
+
+## 1. Choose the right core and install it
+
+| Your MEGA65                 | Model           | Core File `.cor` | Bitstream `.bit`
+|:----------------------------|:----------------|:-----------------|:------------------
+| [[/assets/mega65-r2.jpg]]   | MEGA65 R2       | Core             | Bit
+| [[/assets/mega65-r3.jpg]]   | MEGA65 R3       | Core             | Bit
 
 ## 2. Prepare an SD Card
 
