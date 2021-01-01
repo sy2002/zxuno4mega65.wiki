@@ -11,7 +11,7 @@ Follow these steps to get started:
    
 2. [Choose](#2-choose-the-right-core-and-install-it) the right core and [install](#1-choose-the-right-core-and-install-it) the ZX-Uno @ MEGA65 Core on your machine.
 
-3. [Run a bunch of tests](#3-run-a-bunch-of-tests-to-check-if-everything-works) to check if everything works
+3. [Run a bunch of experiments](#3-run-a-bunch-of-experiments)
 
 4. Learn more about the [[Keyboard Mapping]]
 
@@ -65,7 +65,7 @@ an FPGA JTag connection.
 | [[/assets/mega65-r2.jpg]]   | MEGA65&nbsp;R2  | [zxuno08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/zxuno08.cor)| [zxuno08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/zxuno08.bit)
 | [[/assets/mega65-r3.jpg]]   | MEGA65&nbsp;R3  | [unchecked.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/unchecked.cor)| [unchecked.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/unchecked.bit)
 
-## 3. Run a bunch of tests to check if everything works
+## 3. Run a bunch of experiments
 
 Boot up the core, either using the <kbd>No Scroll</kbd> mechanism or by using the `M65` command line tool. You should see a light gray screen with the following copyright message displayed in black: `(c) 1982 Sinclair Research Ltd`
 
