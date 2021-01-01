@@ -1,4 +1,4 @@
-1. Install the ZX-Uno @ MEGA65 Core on your MEGA65
+1. Choose the right core and install the ZX-Uno @ MEGA65 Core on your MEGA65
 
 2. [Prepare](#how-to-prepare-an-sd-card) an SD card for the ZX-Uno @ MEGA65
 
