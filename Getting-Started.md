@@ -63,7 +63,7 @@ an FPGA JTag connection.
 | Your MEGA65                 | Model           | Core File&nbsp;&nbsp;`.cor` | Bitstream&nbsp;&nbsp;`.bit`
 |:----------------------------|:----------------|:----------------------------|:------------------
 | [[/assets/mega65-r2.jpg]]   | MEGA65&nbsp;R2  | [zxuno08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/zxuno08.cor)| [zxuno08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/zxuno08.bit)
-| [[/assets/mega65-r3.jpg]]   | MEGA65&nbsp;R3  | [unchecked.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/unchecked.cor)| [unchecked.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/32/unchecked.bit)
+| [[/assets/mega65-r3.jpg]]   | MEGA65&nbsp;R3  | [unchecked.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/unchecked.cor)| [unchecked.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/unchecked.bit)
 
 ## 3. Run a bunch of tests to check if everything works
 
