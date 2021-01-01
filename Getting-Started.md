@@ -82,7 +82,10 @@ For your convenience, we are showing the keystrokes here because of the non-triv
 10 PRINT "Hello MEGA65!!!"
 20 GO TO 10
 ```
+
 Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some nice MEGA65 greetings. End the program with <kbd>Restore</kbd> and then press <kbd>Enter</kbd>.
+
+**Important:** Backspace is not <kbd>Inst/Del</kbd> on the ZX Spectrum but <kbd>Arrow left</kbd> (which is the key to the left of <kbd>1</kbd>).
 
 ### Keyboard and joystick
 
