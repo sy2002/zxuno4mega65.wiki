@@ -43,9 +43,8 @@ Additionally we will deliberately download some 48k games that need a manual swi
    b) [mescaline synesthesia by deMarche](ftp://ftp.untergrund.net/users/diver4d/tum09/low-end%20demo/zx_demo_mescaline_synesthesia_with_emu.zip)<br>
    c) [recycler by Thesuper](https://files.scene.org/get/parties/2012/chaosconstructions12/zx_demo/recycler_by_thesuper.zip)
 
-x. In general, when you copy software to your SD card: Make sure that you use the `.tap` format. Other formats, such as `.
+7. In general, when you copy software to your SD card: Make sure that you use the `.tap` format. Other formats will most probably not work.
    
-
 ## 2. Choose the right core and install it
 
 At the time of writing this in January 2020, there are two MEGA65 models out there in the wild: **R2** and **R3** (aka DevKit).
