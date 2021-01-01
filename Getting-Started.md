@@ -68,7 +68,7 @@ an FPGA JTag connection.
 
 ## 3. Run a bunch of tests to check if everything works
 
-Boot up the core, either using the <kbd>No Scroll</kbd> mechanism or by using the `M65` command line tool. You should see a light gray screen with the following copyright message displayed in black: (c) 1982 Sinclair Research Ltd
+Boot up the core, either using the <kbd>No Scroll</kbd> mechanism or by using the `M65` command line tool. You should see a light gray screen with the following copyright message displayed in black: `(c) 1982 Sinclair Research Ltd`
 
 ### 48k Basic
 
@@ -100,4 +100,32 @@ Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some ni
 5. If you have a joystick: Plug it in now into port #1 or #2 and move it. You should see a graphical representation
    of your joystick's movements at the top-right corner of the screen.
 
-6. Activate <kbd>Caps Lock</kbd>
+6. Activate <kbd>Caps Lock</kbd> - this switches the cursor keys into "Virtual Joystick Mode" (joystick emulation). Now
+   use the cursor keys and see, how the movements are also represented at the top-right corner of the screen.
+   Try also the <kbd>Space</kbd> bar: It will trigger the fire button of the emulated joystick.
+
+7. Deactivate <kbd>Caps Lock</kbd>.
+
+### Playing an ULAplus game with joystick
+
+1. Press <kbd>Esc</kbd>
+
+2. If you followed this tutorial in sequence, then you should be still in the `/ZX/TESTS` folder.
+   Press <kbd>Tab</kbd> to go up one folder and go to the `games` folder. 
+
+3. Start Rick Dangerous.
+
+4. You should see a welcome screen. Press the <kbd>Space</kbd> bar: You should now see
+   a screen that lets you choose between "Enhanced Colours" aka **ULAplus mode** and
+   "Standard Colours". And you should hear hear music.
+
+5. Choose <kbd>1</kbd> "Enhanced Colours". You should see "ULA PLUS DETECTED".
+   Then choose <kbd>4</kbd> "Normal Game"
+
+6. You should hear music and have the choice of different joysticks. Press <kbd>4</kbd> to choose
+   "Sinclair". If you have a real joystick, plug it in now (does not matter if you choose port #1 or #2).
+   If you don't, then switch on <kbd>Caps Lock</kbd> now.
+
+7. Press fire on your joystick (or <kbd>Space</kbd> on your keyboard) to start the game.
+
+8. Play with your joystick or using the cursor keys while <kbd>Caps Lock</kbd> is on.
