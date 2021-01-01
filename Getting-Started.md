@@ -13,10 +13,17 @@
 
 ## 1. Choose the right core and install it
 
-| Your MEGA65                 | Model           | Core File `.cor` | Bitstream `.bit`
-|:----------------------------|:----------------|:-----------------|:------------------
-| [[/assets/mega65-r2.jpg]]   | MEGA65 R2       | Core             | Bit
-| [[/assets/mega65-r3.jpg]]   | MEGA65 R3       | Core             | Bit
+At the time of writing this in January 2020, there are two MEGA65 models out there in the wild: **R2** and **R3** (aka DevKit).
+Pick your model in the table below. Download the `.cor` file, if you'd like to install it as described in the
+[MEGA65 User's Guide](https://files.mega65.org/news/MEGA65-User-Guide.pdf)
+*Chapter 5 Cores and Flashing*. Otherwise, you can also use MEGA65's `M65 Command Line Tool` as descibed in 
+*Chapter 12 Data Transfer and Debugging Tools* or Vivado's `Hardware Manager` to directly upload the bitstream (`.bit`) using
+an FPGA JTag connection.
+
+| Your MEGA65                 | Model           | Core File&nbsp;&nbsp;`.cor` | Bitstream&nbsp;&nbsp;`.bit`
+|:----------------------------|:----------------|:----------------------------|:------------------
+| [[/assets/mega65-r2.jpg]]   | MEGA65&nbsp;R2  | Core                        | Bit
+| [[/assets/mega65-r3.jpg]]   | MEGA65&nbsp;R3  | Core                        | Bit
 
 ## 2. Prepare an SD Card
 
