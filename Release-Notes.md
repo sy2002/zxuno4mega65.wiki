@@ -16,3 +16,9 @@
 
 * HDMI
 * Mouse
+* Attaching a real tape player via EAR
+* MIDI
+* UART
+* PZX Player
+* PENTAGON 512k Support
+* Expansion port
