@@ -7,7 +7,7 @@ Release 0.8 is stable and feature rich. Thanks to ESXDOS and SD card support, lo
 * Insert the SD card that you will prepare below into the **internal** SD card slot of the MEGA65 (the one in the bottom tray):
   This is currently the only SD card slot, that this core supports.
 
-### Here is a list, what already works:
+### Here is a list, what works:
 
 * The ZX-Uno core runs flawlessly (CPU, ULA incl. ULAplus, RAM, ROM, ...)
 * 48k BASIC
@@ -19,7 +19,7 @@ Release 0.8 is stable and feature rich. Thanks to ESXDOS and SD card support, lo
   By default, a Sinclair joystick is emulated.
 * SD-Cards via ESXDOS, but only via the **internal** SD card slot
 
-### Not working yet
+### Not working yet:
 
 * HDMI
 * Mouse
