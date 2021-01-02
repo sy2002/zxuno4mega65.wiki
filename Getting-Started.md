@@ -209,3 +209,7 @@ You can use the following commands in 48k BASIC. Always write them as shown here
 
 Here is an [outdated manual](http://www.benophetinternet.nl/hobby/vanmezelf/ESXDOS%20manual.pdf) for ESXDOS.
 There does not seem to be anything newer nor seems to be an official manual by ESXDOS' creators.
+
+### Gaming
+
+You now might want to proceed to the [[Gaming]] section, where you will learn all tips & tricks that make your ZX Spectrum gaming experience pleasant.
