@@ -1,6 +1,6 @@
 ## Currently ZX-Uno @ MEGA65 has not been released, yet
 
-The current state is meant to be released as V0.8. It is stable and feature rich. You can play a ton of classic ZX Spectrum games with it, including AY-3-8910 sound.
+The current state is meant to be released as V0.8. It is stable and feature rich. You can play a ton of classic ZX Spectrum games with it, including AY-3-8910 sound. Also most demos and application programs are working. And you can program in 48k BASIC.
 
 * This core supports the MEGA65 **R2** and **R3**.
 * It uses **VGA** for video output and the **3.5mm audio jack** for audio output. No HDMI.
