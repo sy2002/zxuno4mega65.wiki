@@ -161,7 +161,7 @@ Commando is a perfect example of a 48k game, that needs manual intervention. Fol
 
 5. Press <kbd>Shift</kbd>+<kbd>o</kbd>. You should see `OUT` and a blinking cursor and the letter `L`.
 
-6. Enter `32765, 48` and press <kbd>Return</kbd>
+6. Enter `32765, 48`. You should now have this on your screen: `OUT 32765, 48`. Press <kbd>Return</kbd>.
 
 7. You should see something like: `0 OK, 0:1`
 
