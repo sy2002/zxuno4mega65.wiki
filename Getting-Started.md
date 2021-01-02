@@ -108,6 +108,8 @@ Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some ni
 
 7. Deactivate <kbd>Caps Lock</kbd>.
 
+8. **In any game: Choose "Sinclair" or "Interface 2" as joystick type.**
+
 ### Rick Dangerous: Playing an ULAplus game with joystick
 
 1. Press <kbd>Esc</kbd>
