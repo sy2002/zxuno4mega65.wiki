@@ -60,10 +60,10 @@ Pick your model in the table below. Download the `.cor` file, if you'd like to i
 *Chapter 12 Data Transfer and Debugging Tools* or Vivado's `Hardware Manager` to directly upload the bitstream (`.bit`) using
 an FPGA JTag connection.
 
-| Your MEGA65                 | Model           | Core File&nbsp;&nbsp;`.cor` | Bitstream&nbsp;&nbsp;`.bit`
-|:----------------------------|:----------------|:----------------------------|:------------------
-| [[/assets/mega65-r2.jpg]]   | MEGA65&nbsp;R2  | [r2zxu08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/r2zxu08.cor)| [r2zxu08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/r2zxu08.bit)
-| [[/assets/mega65-r3.jpg]]   | MEGA65&nbsp;R3  | [r3zxu08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/r3zxu08.cor)| [r3zxu08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/r3zxu08.bit)
+| Your MEGA65                 | Model                | Core File&nbsp;&nbsp;`.cor` | Bitstream&nbsp;&nbsp;`.bit`
+|:----------------------------|:---------------------|:----------------------------|:------------------
+| [[/assets/mega65-r2.jpg]]   | Preseries R2&nbsp;R2 | [r2zxu08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/r2zxu08.cor)| [r2zxu08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/r2zxu08.bit)
+| [[/assets/mega65-r3.jpg]]   | DevKit&nbsp;R3       | [r3zxu08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/r3zxu08.cor)| [r3zxu08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/r3zxu08.bit)
 
 ## 3. Run a bunch of experiments
 
