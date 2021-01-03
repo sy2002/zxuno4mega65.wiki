@@ -9,7 +9,7 @@ Follow these steps to get started:
 
 1. [Prepare](#1-prepare-an-sd-card) an SD card
    
-2. [Choose](#2-choose-the-right-core-and-install-it) the right core and [install](#2-choose-the-right-core-and-install-it) the ZX-Uno @ MEGA65 Core on your machine.
+2. [Download](#2-choose-the-right-core-and-install-it) the right core and [install](#2-choose-the-right-core-and-install-it) the ZX-Uno @ MEGA65 Core on your machine.
 
 3. [Run a bunch of experiments](#3-run-a-bunch-of-experiments)
 
