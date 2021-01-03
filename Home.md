@@ -2,7 +2,7 @@
 This MEGA65 Core is based on Miguel Angel Rodriguez Jodar's great [ZX-Uno](https://zxuno.speccy.org/index_e.shtml). It was ported to the MEGA65 in 2020/21 by [sy2002](http://sy2002.de). The ZX Spectrum is quite a machine! For sure not self-explanatory for beginners and the core does need a specially prepared SD card, so do not miss the [[Getting Started]] tutorial.
 [[/assets/ZXSpectrum48k.jpg]]
 
-1. Walk through the [[Getting Started]] tutorial: Download the right core and prepare the SD card
+1. Walk through the [[Getting Started]] tutorial: [[Download the right core and prepare the SD card|Getting Started]]
 
 2. Learn more about the [[Keyboard Mapping]] 
 
