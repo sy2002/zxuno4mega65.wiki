@@ -46,14 +46,14 @@ Additionally we will deliberately download some 48k games that need a manual swi
 4. Download the keyboard and joystick test program [testkeys.tap](https://github.com/sy2002/zxuno4mega65/raw/master/test/keyb_test/testkeys.tap)
    and copy it into the `tests` folder.
 
-5. Copy the following downloads into the `games` folder. You might want to rename them to the 8.3 naming scheme for
+5. Unzip the following downloads into the `games` folder. You might want to rename them to the 8.3 naming scheme for
    a more convenient file name display in ESXDOS:
   
    a) [Rick Dangerous](http://abrimaal.pro-e.pl/zx/rick-dangerous.tap.zip), ULAPplus version, runs directly from NMI menu<br>
    b) [Commando](http://abrimaal.pro-e.pl/zx/commando.zip), ULAplus version, needs a manual switch to 48k mode<br>
    c) [Boulder Dash](https://www.worldofspectrum.org//pub/sinclair/games/b/BoulderDash.tap.zip), standard version, is very slow, needs a speed-up
 
-6. Copy the following downloads into the `demos` folder. 
+6. Unzip the following downloads into the `demos` folder. 
 
    a) [aeon by Triebkraft & 4th Dimension](ftp://ftp.untergrund.net/users/diver4d/tbk4d-08-aeonfinal.zip)<br>
    b) [mescaline synesthesia by deMarche](ftp://ftp.untergrund.net/users/diver4d/tum09/low-end%20demo/zx_demo_mescaline_synesthesia_with_emu.zip)<br>
