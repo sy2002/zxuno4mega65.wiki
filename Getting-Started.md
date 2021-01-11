@@ -49,7 +49,8 @@ Additionally we will deliberately download some 48k games that need a manual swi
    a) [aeon by Triebkraft & 4th Dimension](ftp://ftp.untergrund.net/users/diver4d/tbk4d-08-aeonfinal.zip)<br>
    b) [mescaline synesthesia by deMarche](ftp://ftp.untergrund.net/users/diver4d/tum09/low-end%20demo/zx_demo_mescaline_synesthesia_with_emu.zip)<br>
 
-7. In general, when you copy software to your SD card: Make sure that you use the `.tap` format. Other formats will most probably not work.
+7. In general, when you copy software to your SD card: Make sure that you use the `.tap` format. Other formats will most probably not work,
+   so you will need to unzip ZIP files first and choose the right files.
    
 ## 2. Choose the right core and install it
 
