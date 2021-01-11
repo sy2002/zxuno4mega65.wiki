@@ -89,7 +89,11 @@ Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some ni
 
 ### Keyboard and joystick
 
-1. Press <kbd>Esc</kbd> while being in 48k BASIC or while you see the initial copyright screen.
+1. Press <kbd>Esc</kbd> while being in 48k BASIC or while you see the initial copyright screen.<br><br>
+   **Caution: Do not mix up the <kbd>Run/Stop</kbd> key with the <kbd>Esc</kbd> key!
+     <kbd>Esc</kbd> is one key to the right of <kbd>Run/Stop</kbd>.**<br><br>
+   (If you cannot wait to learn more about the <kbd>Run/Stop</kbd> key then head to the [[Keyboard Mapping]] section, but instead,
+    we would advise continuing with this tutorial first.)
 
 2. The ESCDOS NMI Menu opens. This is a convenient file browser and program starter. You can press <kbd>h</kbd> to see
    a nice help screen, but then you need to reset your MEGA65 afterwards, so we propose not to press <kbd>h</kbd> right now.
@@ -112,8 +116,7 @@ Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some ni
 
 ### Rick Dangerous: Playing an ULAplus game with joystick
 
-1. Press <kbd>Esc</kbd>
-
+1. Press <kbd>Esc</kbd>. (Do not mix up <kbd>Run/Stop</kbd> with <kbd>Esc</kbd>.)
 2. If you followed this tutorial in sequence, then you should be still in the `/ZX/TESTS` folder.
    Press <kbd>Tab</kbd> to go up one folder and go to the `games` folder. 
 
@@ -136,7 +139,7 @@ Now press <kbd>r</kbd> and press <kbd>Enter</kbd>. The screen fills with some ni
 
 ### Commando: Playing a 48k game that needs manual intervention
 
-1. Press <kbd>Esc</kbd>
+1. Press <kbd>Esc</kbd>. (Do not mix up <kbd>Run/Stop</kbd> with <kbd>Esc</kbd>.)
 
 2. If you followed this tutorial in sequence, then you should be still in the `/ZX/GAMES` folder.
 
