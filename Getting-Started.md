@@ -5,6 +5,13 @@ Make sure you use the right hardware:
 * Insert the SD card that you will prepare below into the **internal** SD card slot of the MEGA65 (the one in the bottom tray):
   This is currently the only SD card slot, that this core supports.
 
+Important keys:
+
+* <kbd>Esc</kbd> enters the file manager where you can browse the SD card and load/run programs. Use the cursor keys to navigate,
+  <kbd>Enter</kbd> to open a subfolder or run a program and <kbd>Tab</kbd> to go up one sub-folder-level.
+* Backspace is not <kbd>Inst/Del</kbd> on the ZX Spectrum but <kbd>Arrow left</kbd> (which is the key to the left of <kbd>1</kbd>).
+* When <kbd>Caps Lock</kbd> is on, then the cursor keys are emulating a Sinclair (aka Interface 2) joystick, while the <kbd>Space</kbd> bar is the fire button.
+
 Follow these steps to get started:
 
 1. [Prepare](#1-prepare-an-sd-card) an SD card
