@@ -19,8 +19,10 @@ Follow these steps to get started:
 
 Important keys:
 
-* <kbd>Esc</kbd> enters the file manager where you can browse the SD card and load/run programs. Use the cursor keys to navigate,
+* <kbd>Esc</kbd> enters the file manager. Do not mix up <kbd>Run/Stop</kbd> with <kbd>Esc</kbd>.
+  In the file manager you can browse the SD card and load/run programs. Use the cursor keys to navigate,
   <kbd>Enter</kbd> to open a subfolder or run a program and <kbd>Tab</kbd> to go up one sub-folder-level.
+
 * Backspace is not <kbd>Inst/Del</kbd> on the ZX Spectrum but <kbd>Arrow left</kbd> (which is the key to the left of <kbd>1</kbd>).
 * When <kbd>Caps Lock</kbd> is on, then the cursor keys are emulating a Sinclair (aka Interface 2) joystick, while the <kbd>Space</kbd> bar is the fire button.
 
