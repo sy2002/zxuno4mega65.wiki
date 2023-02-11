@@ -1,11 +1,16 @@
-Make sure you use the right hardware:
+### Make sure you use the right hardware:
 
 * This core supports the MEGA65 **R2** and **R3**.
-* It uses **VGA** for video output and the **3.5mm audio jack** for audio output. No HDMI.
+* It uses **VGA** for video output and the **3.5mm audio jack** for audio output. **No HDMI.**
 * Insert the SD card that you will prepare below into the **internal** SD card slot of the MEGA65 (the one in the bottom tray):
   This is currently the only SD card slot, that this core supports.
 
-Follow these steps to get started:
+### Avoid hardware problems:
+
+* Only use FAT32 formatted "brand" SD cards (no "noname" cards) which are between **4 GB and 32 GB in size**. Larger or smaller won't work reliably.
+* The MEGA65 has a HDMI back powering problem - [please read the FAQ for the C64 core](https://github.com/MJoergen/C64MEGA65/blob/master/FAQ.md) since what is written there also applies for the ZX Uno core.
+
+### Follow these steps to get started:
 
 1. [Prepare](#1-prepare-an-sd-card) an SD card
    
