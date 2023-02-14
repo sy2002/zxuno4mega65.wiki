@@ -1,14 +1,19 @@
 ### Make sure you use the right hardware:
 
 * This core supports the MEGA65 **R2** and **R3**.
-* It uses **VGA** for video output and the **3.5mm audio jack** for audio output. **No HDMI.**
+* It uses **VGA** for video output and the **3.5mm audio jack** for audio output.
+* **No HDMI support, yet.**
 * Insert the SD card that you will prepare below into the **internal** SD card slot of the MEGA65 (the one in the bottom tray):
   This is currently the only SD card slot, that this core supports.
 
 ### Avoid hardware problems:
 
+* All currently available MEGA65 machines have a bug on their PCB which is called "HDMI back powering". Although
+  this core is not supporting HDMI yet, your machine might suffer from HDMI back powering (i.e. because a cable
+  is connected and a HDMI monitor is ON) and this might lead to the core not being able to read the SD card.
+  Please head over to the [C64 for MEGA65 core's FAQ](https://github.com/MJoergen/C64MEGA65/blob/master/FAQ.md)
+  and learn more about HDMI back powering and resolve the issue before you proceed with this tutorial.
 * Only use FAT32 formatted "brand" SD cards (no "noname" cards) which are between **4 GB and 32 GB in size**. Larger or smaller won't work reliably.
-* The MEGA65 has a HDMI back powering problem - [please read the FAQ for the C64 core](https://github.com/MJoergen/C64MEGA65/blob/master/FAQ.md) since what is written there also applies for the ZX Uno core.
 
 ### Follow these steps to get started:
 
@@ -68,17 +73,22 @@ Additionally we will deliberately download some 48k games that need a manual swi
    
 ## 2. Choose the right core and install it
 
-At the time of writing this in January 2020, there are two MEGA65 models out there in the wild: **R2** and **R3** (aka DevKit).
-Pick your model in the table below. Download the `.cor` file, if you'd like to install it as described in the
-[MEGA65 User's Guide](https://files.mega65.org/news/MEGA65-User-Guide.pdf)
-*Chapter 5 Cores and Flashing*. Otherwise, you can also use MEGA65's `M65 Command Line Tool` as descibed in 
-*Chapter 12 Data Transfer and Debugging Tools* or Vivado's `Hardware Manager` to directly upload the bitstream (`.bit`) using
-an FPGA JTag connection.
+If you don't know what the right core is, then the probability is 99.9% that the so called **R3** core
+is the right core for you. In 2019 and 2020 there were some pre-series models called **R2** and if you
+have such a machine, you tend to know this.
 
-| Your MEGA65                 | Model             | Core File&nbsp;&nbsp;`.cor` | Bitstream&nbsp;&nbsp;`.bit`
-|:----------------------------|:------------------|:----------------------------|:------------------
-| [[/assets/mega65-r2.jpg]]   | Pre&#8209;series&nbsp;R2 | [r2zxu08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/r2zxu08.cor)| [r2zxu08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R2/r2zxu08.bit)
-| [[/assets/mega65-r3.jpg]]   | DevKit&nbsp;R3    | [r3zxu08.cor](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/r3zxu08.cor)| [r3zxu08.bit](https://github.com/sy2002/zxuno4mega65/raw/master/bin/R3/r3zxu08.bit)
+So try the **R3** core first: [Go to the MEGA65 FileHost and download the ZIP](https://files.mega65.org?id=bdaeb7e0-9fc8-4185-99de-104d01229f27), unpack it and choose the `.cor` file from the subfolder `R3`. If you know what you are
+doing, you can also use the `.bit` file. Only use the files from the `R2` folder if you are absolutely
+sure that you have one of these rare pre-series models.
+
+If you don't know how to install an alternative core, please head to the [website that lists alternative
+cores (https://sy2002.github.io)](https://sy2002.github.io/m65cores/), scroll down to the section
+"How do I install an alternative MEGA65 core?" and follow the instructions there.
+
+**IMPORTANT:** Currently, the officially released V0.8 core has a problem with newer batches of the MEGA65
+hardware. If you see "ambulance lights" when trying to boot the core, i.e. the left and right LED on the
+MEGA65's case are blinking in blue color, then use
+[this workaround core called `ZXUNO4M65-MAX10-fix.cor`](https://github.com/sy2002/zxuno4mega65/raw/reset-workaraound/bin/R3/ZXUNO4M65-MAX10-fix.cor).
 
 ## 3. Run a bunch of experiments
 
