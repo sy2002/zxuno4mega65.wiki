@@ -240,4 +240,8 @@ There does not seem to be anything newer nor seems to be an official manual by E
 
 ### Gaming
 
-You now might want to proceed to the [[Gaming]] section, where you will learn all tips & tricks that make your ZX Spectrum gaming experience pleasant.
+1. Learn more about the [[Keyboard Mapping]]
+
+2. Learn more about how to use [[Joysticks]]
+
+3. Learn tips & tricks that make your ZX Spectrum gaming experience pleasant: Proceed to the [[Gaming]] section
