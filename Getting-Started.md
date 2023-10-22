@@ -1,19 +1,24 @@
 ### Make sure you use the right hardware:
 
-* This core supports the MEGA65 **R2** and **R3**.
-* It uses **VGA** for video output and the **3.5mm audio jack** for audio output.
-* **No HDMI support, yet.**
-* Insert the SD card that you will prepare below into the **internal** SD card slot of the MEGA65 (the one in the bottom tray):
-  This is currently the only SD card slot, that this core supports.
+* The most recent Version 1.0 of this core is compatible with the R3 (DevKits) and R3A versions of the
+  MEGA65. If you received your MEGA65 before November 2023, you very likely have an R3 or R3A model,
+  making this core suitable for your device.
+* It neither supports the R2 prototype any more (R2 users can still use Version 0.8 of the core),
+  nor does it support R4/R5 boards (most recent MEGA65 deliveries post November 2023).
+* The video output is either analog via the VGA port of the MEGA65 or digital via the HDMI port.
+  Audio output is supported via the 3.5mm analog audio jack and via HDMI audio.
+* Insert the SD card that you will prepare by following the steps below before starting the core!
+  Be aware that the SD card at the back of the machine takes precedence over the SD card at the bottom.
 
 ### Avoid hardware problems:
 
-* All currently available MEGA65 machines have a bug on their PCB which is called "HDMI back powering". Although
-  this core is not supporting HDMI yet, your machine might suffer from HDMI back powering (i.e. because a cable
+* All currently available MEGA65 machines have a bug on their PCB which is called "HDMI back powering".
+  Your machine might suffer from HDMI back powering (i.e. because a cable
   is connected and a HDMI monitor is ON) and this might lead to the core not being able to read the SD card.
   Please head over to the [C64 for MEGA65 core's FAQ](https://github.com/MJoergen/C64MEGA65/blob/master/FAQ.md)
   and learn more about HDMI back powering and resolve the issue before you proceed with this tutorial.
-* Only use FAT32 formatted "brand" SD cards (no "noname" cards) which are between **4 GB and 32 GB in size**. Larger or smaller won't work reliably.
+* Only use FAT32 formatted "brand" SD cards (no "noname" cards) which are between **4 GB and 32 GB in size**.
+  Larger or smaller won't work reliably.
 
 ### Follow these steps to get started:
 
