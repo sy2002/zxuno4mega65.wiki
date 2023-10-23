@@ -52,6 +52,7 @@ Additionally we will deliberately download some 48k games that need a manual swi
 
 1. ZX-Uno @ MEGA65 needs **ESXDOS** (http://esxdos.org) to access the SD card.<br>
    We are currently supporting version 0.8.8, download it [here](http://www.esxdos.org/files/esxdos088.zip).
+   **Do use version 0.8.8, do not use any older or newer version!**
 
 2. From the unzipped ESXDOS archive, copy the folders `BIN`, `SYS` and `TMP` to your SD Card.
    You do not need the other files outside these three subfolders.
