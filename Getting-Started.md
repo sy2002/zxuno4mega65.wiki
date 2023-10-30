@@ -13,6 +13,10 @@
   side of the MEGA65. The SD card at the back of the machine takes precedence over the SD card at
   the bottom.
 
+### Download the core
+
+Download the latest core from the [MEGA65 File Host](https://files.mega65.org?id=bdaeb7e0-9fc8-4185-99de-104d01229f27).
+
 ### Avoid hardware problems:
 
 * All currently available MEGA65 machines have a bug on their PCB which is called "HDMI back powering".
