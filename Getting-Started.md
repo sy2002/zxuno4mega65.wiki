@@ -68,7 +68,7 @@ Additionally we will deliberately download some 48k games that need a manual swi
 
 3. Create a new folder called `zx` and inside this folder create three more folders: `demos`, `games` and `tests`.
 
-4. Download the keyboard and joystick test program [testkeys.tap](https://github.com/sy2002/zxuno4mega65/raw/master/test/keyb_test/testkeys.tap)
+4. Download the keyboard and joystick test program [testkeys.tap](https://github.com/sy2002/zxuno4mega65/raw/master/CORE/test/keyb_test/testkeys.tap)
    and copy it into the `tests` folder.
 
 5. Unzip the following downloads into the `games` folder. You might want to rename them to the 8.3 naming scheme for
