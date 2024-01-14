@@ -1,31 +1,33 @@
-### Make sure you use the right hardware:
+### Download the core
 
-* The most recent Version 1.0 of this core is compatible with the R3 (DevKits) and R3A versions of the
-  MEGA65. If you received your MEGA65 before November 2023, you very likely have an R3 or R3A model,
-  making this core suitable for your device.
-* It neither supports the R2 prototype any more (R2 users can still use Version 0.8 of the core),
-  nor does it support R4/R5 boards (most recent MEGA65 deliveries post November 2023).
+* Download the latest core from the [MEGA65 File Host](https://files.mega65.org?id=bdaeb7e0-9fc8-4185-99de-104d01229f27).
+
+* If your MEGA65 was manufactured before 2024, then choose `zxuno-v1.2-r3.cor` from the ZIP otherwise choose `zxuno-v1.2-r6.cor`.
+
+* Learn more about different MEGA65 models [here](https://github.com/sy2002/zxuno4mega65/blob/develop/doc/models.md).
+
 * The default video resolution of the core is PAL 576p @ 50 Hz. The core supports analog video
   and audio output (VGA port and 3.5mm analog audio jack) and digital video and audio output
   using HDMI.
+
+### Avoid SD card problems
+
 * Insert the SD card that you will prepare by following the steps below before starting the core!
+
 * You can choose to use the SD card at the bottom tray of the MEGA65 or the SD card at the back
   side of the MEGA65. The SD card at the back of the machine takes precedence over the SD card at
   the bottom.
 
-### Download the core
-
-Download the latest core from the [MEGA65 File Host](https://files.mega65.org?id=bdaeb7e0-9fc8-4185-99de-104d01229f27).
-
-### Avoid hardware problems:
-
-* All currently available MEGA65 machines have a bug on their PCB which is called "HDMI back powering".
-  Your machine might suffer from HDMI back powering (i.e. because a cable
-  is connected and a HDMI monitor is ON) and this might lead to the core not being able to read the SD card.
-  Please head over to the [C64 for MEGA65 core's FAQ](https://github.com/MJoergen/C64MEGA65/blob/master/FAQ.md)
-  and learn more about HDMI back powering and resolve the issue before you proceed with this tutorial.
 * Only use FAT32 formatted "brand" SD cards (no "noname" cards) which are between **4 GB and 32 GB in size**.
   Larger or smaller won't work reliably.
+
+### Avoid hardware problems (pre 2024 MEGA65 machines only)
+
+All MEGA65 machines built before 2024 have a bug on their PCB which is called "HDMI back powering".
+Your machine might suffer from HDMI back powering (i.e. because a cable
+is connected and a HDMI monitor is ON) and this might lead to the core not being able to read the SD card.
+Please head over to the [C64 for MEGA65 core's FAQ](https://github.com/MJoergen/C64MEGA65/blob/master/FAQ.md)
+and learn more about HDMI back powering and resolve the issue before you proceed with this tutorial.
 
 ### Follow these steps to get started:
 
