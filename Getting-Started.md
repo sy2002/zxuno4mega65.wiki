@@ -1,3 +1,5 @@
+**The ZX Spectrum is quite a machine! For sure not self-explanatory for beginners and the core does need a specially prepared SD card, so you need to walk through this Getting Started tutorial.**
+
 ### Download the core
 
 * Download the latest core from the [MEGA65 File Host](https://files.mega65.org?id=bdaeb7e0-9fc8-4185-99de-104d01229f27).
