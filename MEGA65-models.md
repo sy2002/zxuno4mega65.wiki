@@ -3,7 +3,7 @@ There are different MEGA65 models out there in the wild, so make sure you choose
 ### TL;DR
 
 If your MEGA65 was manufactured before 2024, then choose
-`zxuno-v1.2-r3.cor` otherwise choose `zxuno-v1.2-r6.cor`.
+`zxuno-v1.3-r3.cor` otherwise choose `zxuno-v1.3-r6.cor`.
 
 ### Details
 
