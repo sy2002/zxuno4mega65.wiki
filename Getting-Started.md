@@ -4,7 +4,7 @@
 
 * Download the latest core from the [MEGA65 File Host](https://files.mega65.org?id=bdaeb7e0-9fc8-4185-99de-104d01229f27).
 
-* If your MEGA65 was manufactured before 2024, then choose `zxuno-v1.2-r3.cor` from the ZIP otherwise choose `zxuno-v1.2-r6.cor`. If you are interested, then learn more about the different [[MEGA65 models]].
+* If your MEGA65 was manufactured before 2024, then choose `zxuno-v1.3-r3.cor` from the ZIP otherwise choose `zxuno-v1.3-r6.cor`. If you are interested, then learn more about the different [[MEGA65 models]].
 
 * The default video resolution of the core is PAL 576p @ 50 Hz. The core supports analog video
   and audio output (VGA port and 3.5mm analog audio jack) and digital video and audio output
